@@ -1,4 +1,4 @@
-<img src="assets/profile-banner.svg" alt="Siful Islam (Ovi), Java Backend Engineer, 9+ years of experience in enterprise and public-sector systems" width="100%">
+<img src="assets/header.svg" alt="Siful Islam (Ovi), Java Backend Engineer, enterprise and public-sector systems" width="100%">
 
 I build the systems organizations run on every day: **payroll, HR, accounting, court services and national exams**. At Dynamic Solution Innovators (DSi), I lead a team of 5 on an ERP platform covering about 8,000 employees and pensioners.
 
