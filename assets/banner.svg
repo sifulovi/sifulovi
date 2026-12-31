@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Siful Islam (Ovi), Java Backend Engineer. 9+ years of experience, leads a team of 5, ERP covering about 8,000 people, 95% less processing time on a judicial platform.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Siful Islam (Ovi), Java Backend Engineer, 9+ years of experience in enterprise and public-sector systems">
 <style>text{font-family:-apple-system,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}</style>
-<rect width="1200" height="380" rx="14" fill="#10231d"/>
-<rect x="56" y="62" width="6" height="104" fill="#f2b84b"/>
-<text x="84" y="112" font-size="56" font-weight="700" fill="#ffffff">Siful Islam (Ovi)</text>
-<text x="84" y="160" font-size="28" fill="#c9d8d1">Java Backend Engineer for enterprise and public-sector systems</text>
-<line x1="56" y1="222" x2="1144" y2="222" stroke="#35524a" stroke-width="1.5"/>
-<g font-size="46" font-weight="700" fill="#f2b84b"><text x="56" y="290">9+</text><text x="296" y="290">5</text><text x="536" y="290">~8,000</text><text x="846" y="290">95%</text></g>
-<g font-size="21" fill="#c9d8d1"><text x="56" y="324">years of experience</text><text x="296" y="324">engineers in my team</text><text x="536" y="324">people covered by our ERP</text><text x="846" y="324">less processing time on a</text><text x="846" y="350">judicial platform I led</text></g>
+<rect width="1200" height="230" rx="14" fill="#10231d"/>
+<rect x="56" y="50" width="6" height="130" fill="#f2b84b"/>
+<text x="84" y="98" font-size="56" font-weight="700" fill="#ffffff">Siful Islam (Ovi)</text>
+<text x="84" y="140" font-size="28" font-weight="600" fill="#f2b84b">Java Backend Engineer</text>
+<text x="84" y="176" font-size="24" fill="#c9d8d1">9+ years of experience in enterprise and public-sector systems</text>
 </svg>
